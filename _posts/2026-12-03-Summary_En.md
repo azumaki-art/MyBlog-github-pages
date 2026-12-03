@@ -1,3 +1,8 @@
+---
+title: "Qwen3.5-4B Neuron Steering: Experimental Results & Technical Summary Report"
+date: 2026-12-03
+---
+
 # Qwen3.5-4B Neuron Steering: Experimental Results & Technical Summary Report
 
 > **Project Title**: Targeted Neuron Steering and Villainous/Persona Representation Control in Qwen3.5-4B  
